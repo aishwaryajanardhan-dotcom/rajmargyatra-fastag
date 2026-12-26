@@ -1,0 +1,12 @@
+[
+  {"name":"Tumakuru highway stop","town":"Tumakuru","km":62.3,"ll":[77.10049,13.37807],"network":"5G","bars":4,"has":"Food, fuel, toilets"},
+  {"name":"Hiriyur highway stop","town":"Hiriyur","km":149.7,"ll":[76.61304,13.95791],"network":"4G","bars":4,"has":"Fuel, tea stall"},
+  {"name":"Davanagere highway stop","town":"Davanagere","km":251.7,"ll":[75.91099,14.43608],"network":"5G","bars":4,"has":"Food, fuel, toilets"},
+  {"name":"Haveri highway stop","town":"Haveri","km":324.6,"ll":[75.37995,14.79342],"network":"4G","bars":3,"has":"Food, toilets"},
+  {"name":"Hubballi highway stop","town":"Hubballi","km":391.1,"ll":[75.14619,15.3014],"network":"5G","bars":4,"has":"Food, fuel, EV charging"},
+  {"name":"Belagavi highway stop","town":"Belagavi","km":492.1,"ll":[74.52515,15.88002],"network":"5G","bars":4,"has":"Food, fuel, toilets"},
+  {"name":"Nipani highway stop","town":"Nipani","km":559.8,"ll":[74.37504,16.39475],"network":"4G","bars":3,"has":"Fuel, toilets"},
+  {"name":"Kolhapur highway stop","town":"Kolhapur","km":601.8,"ll":[74.28181,16.74005],"network":"5G","bars":4,"has":"Food, fuel, EV charging"},
+  {"name":"Karad highway stop","town":"Karad","km":665.5,"ll":[74.17689,17.27659],"network":"5G","bars":3,"has":"Food, fuel"},
+  {"name":"Satara highway stop","town":"Satara","km":716,"ll":[74.02411,17.68782],"network":"5G","bars":4,"has":"Food, fuel, toilets"}
+]

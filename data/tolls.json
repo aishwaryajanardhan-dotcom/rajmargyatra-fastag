@@ -1,0 +1,18 @@
+[
+  {"name":"Bengaluru-Nelamangala","near":"Nelamangala","price":35,"km":4.4,"ll":[77.49435,13.04967],"by":"NHAI","position":"osm"},
+  {"name":"Nelamangala","near":"Nelamangala","price":60,"km":12.8,"ll":[77.42423,13.07986],"by":"NHAI","position":"osm"},
+  {"name":"Kulumapalya","near":"Nelamangala","price":25,"km":19.6,"ll":[77.37449,13.11456],"by":"NHAI","position":"osm"},
+  {"name":"Chokkenahalli","near":"Tumakuru","price":40,"km":51,"ll":[77.16188,13.30192],"by":"NHAI","position":"osm"},
+  {"name":"Thayanathuragam","near":"Sira","price":40,"km":93.3,"ll":[76.95423,13.61207],"by":"NHAI","position":"approx"},
+  {"name":"Rajatadripura","near":"Hiriyur","price":80,"km":162,"ll":[76.56045,14.05367],"by":"NHAI","position":"approx"},
+  {"name":"Chalageri","near":"Ranebennur","price":150,"km":277,"ll":[75.72795,14.55674],"by":"NHAI","position":"osm"},
+  {"name":"Bankapur","near":"Haveri","price":105,"km":342.2,"ll":[75.27974,14.90993],"by":"NHAI","position":"osm"},
+  {"name":"Narendra","near":"Dharwad","price":45,"km":422.6,"ll":[74.9675,15.49478],"by":"NHAI","position":"approx"},
+  {"name":"Hirebagewadi","near":"Belagavi","price":125,"km":471.9,"ll":[74.64774,15.76306],"by":"NHAI","position":"osm"},
+  {"name":"Hattargi","near":"Hukkeri","price":35,"km":524.1,"ll":[74.51683,16.14338],"by":"NHAI","position":"osm"},
+  {"name":"Kognoli","near":"Nipani","price":60,"km":577.6,"ll":[74.31814,16.5422],"by":"NHAI","position":"osm"},
+  {"name":"Kini","near":"Kolhapur","price":65,"km":617.5,"ll":[74.29823,16.87667],"by":"NHAI","position":"osm"},
+  {"name":"Tasawade","near":"Karad","price":70,"km":677.1,"ll":[74.12289,17.36573],"by":"NHAI","position":"osm"},
+  {"name":"Anewadi","near":"Satara","price":85,"km":731.3,"ll":[73.97182,17.8094],"by":"NHAI","position":"osm"},
+  {"name":"Khed Shivapur","near":"Pune","price":125,"km":797.8,"ll":[73.8518,18.32746],"by":"NHAI","position":"osm"}
+]
